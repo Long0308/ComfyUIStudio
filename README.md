@@ -11,6 +11,13 @@ Hai domain chỉ chia sẻ **engine** ([studio-video-engine](skills/studio-video
 
 > Repo này **không chứa** file model (`*.safetensors`, `*.ckpt`, `*.pth`, `*.gguf`, `*.bin`), không chứa video/audio render, không chứa khoá/token. Model tải bằng [models/DOWNLOAD-MODELS.ps1](models/DOWNLOAD-MODELS.ps1) theo [models/model-manifest.csv](models/model-manifest.csv).
 
+## Nghe mẫu giọng
+
+Mở kho Voice bằng tài khoản GitHub được cấp quyền để nghe giọng NEWTECONS và JennieJoy.
+
+- [Nghe nhanh các mẫu đã chọn](https://github.com/Long0308/JennieJoy-Studio-03Voice#nghe-thử-ngay)
+- [Xem toàn bộ giọng và file WAV/MP3 theo tên](https://github.com/Long0308/JennieJoy-Studio-03Voice/blob/main/production-local/character-library/README_GIONG.md)
+
 ## 1. Cấu trúc repo
 
 | Thư mục | Nội dung |
